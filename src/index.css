@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS 变量 - 浅色模式（默认） */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f4f6;
+  --bg-tertiary: #e5e7eb;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-tertiary: #9ca3af;
+  --border-color: #e5e7eb;
+  --header-bg: #ffffff;
+  --message-user-bg: #3b82f6;
+  --message-user-text: #ffffff;
+  --message-assistant-bg: #f3f4f6;
+  --message-assistant-text: #111827;
+  --input-bg: #ffffff;
+  --sidebar-bg: #111827;
+  --sidebar-text: #ffffff;
+  --hover-bg: #f3f4f6;
+}
+
+/* 深色模式变量 */
+.dark {
+  --bg-primary: #1f2937;
+  --bg-secondary: #111827;
+  --bg-tertiary: #374151;
+  --text-primary: #f9fafb;
+  --text-secondary: #d1d5db;
+  --text-tertiary: #9ca3af;
+  --border-color: #374151;
+  --header-bg: #1f2937;
+  --message-user-bg: #2563eb;
+  --message-user-text: #ffffff;
+  --message-assistant-bg: #374151;
+  --message-assistant-text: #f9fafb;
+  --input-bg: #374151;
+  --sidebar-bg: #111827;
+  --sidebar-text: #f9fafb;
+  --hover-bg: #374151;
+}
+
+/* 全局样式应用 CSS 变量 */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 自定义滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-tertiary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
